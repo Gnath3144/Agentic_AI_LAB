@@ -1,0 +1,28 @@
+
+[
+    {
+        "topic": "Generative AI in education",
+        "type": "benefit",
+        "content": "Generative AI can provide personalised learning support, explain difficult concepts, generate practice questions and help learners receive immediate feedback."
+    },
+    {
+        "topic": "Generative AI in education",
+        "type": "benefit",
+        "content": "Teachers can use Generative AI to create lesson plans, learning materials, quizzes and differentiated learning activities."
+    },
+    {
+        "topic": "Generative AI in education",
+        "type": "risk",
+        "content": "Students may become overly dependent on AI-generated answers, reducing independent thinking and problem-solving practice."
+    },
+    {
+        "topic": "Generative AI in education",
+        "type": "risk",
+        "content": "AI systems may produce inaccurate or fabricated information. Important educational content requires verification."
+    },
+    {
+        "topic": "Generative AI in education",
+        "type": "risk",
+        "content": "Uploading identifiable student information to AI services can create privacy and data protection risks."
+    }
+]
